@@ -1,0 +1,500 @@
+/* ============================================================================
+ * MagicMirror² Custom Stylesheet
+ *
+ * MagicMirror² Founder & Creator: Michael Teeuw (https://magicmirror.builders)
+ * Custom Implementation, Layout & Modules: Christina Austin
+ * Last Updated: 2026-12-26
+ * ============================================================================ */
+
+/* ============================================================================
+ * 1. GLOBAL THEME & SCREEN MARGINS
+ * ============================================================================ */
+:root {
+    --gap-body-top: 15px !important;
+    --gap-body-right: 15px !important;
+    --gap-body-bottom: 15px !important;
+    --gap-body-left: 10px !important;
+}
+
+html, body {
+    background-color: #000000 !important;
+}
+
+body {
+    margin: 15px 15px 15px 10px !important;
+    width: calc(100% - 25px) !important;
+    height: calc(100% - 30px) !important;
+}
+
+.region.top.left,
+.region.bottom.left,
+.region.left {
+    left: 0px !important;
+    margin-left: 0px !important;
+    padding-left: 0px !important;
+}
+
+.region.top.right {
+    top: 0px !important;
+    padding-top: 5px !important;
+}
+
+.region.top.right .container {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-end !important;
+}
+
+/* Vibrant Light Greek Blue Headers */
+.module .header,
+.weather .header,
+header {
+    color: #5fa5ff !important;
+    border-bottom: 2px solid #00A3E0 !important;
+    text-shadow: 0 0 8px rgba(0, 163, 224, 0.4);
+}
+
+/* Primary & Secondary Typography */
+.bright, .clock .time, .weather .temp {
+    color: #FFFFFF !important;
+    text-shadow: 0 0 5px rgba(0, 163, 224, 0.2);
+}
+
+.normal, .newsfeed .newsfeed-title {
+    color: #FFFFFF !important;
+}
+
+.dimmed, .weather .wind, .weather .humidity, .clock .date {
+    color: #5fa5ff !important;
+    opacity: 0.8;
+}
+
+.wi, .fa {
+    color: #5fa5ff !important;
+}
+
+/* ============================================================================
+ * 2. TOP LEFT: SPARTATHLON COUNTDOWN (MMM-Sparta)
+ * ============================================================================ */
+.MMM-Sparta,
+.MMM-Sparta .module-content {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    text-align: left !important;
+}
+
+.MMM-Sparta .spartathlon-countdown-wrapper {
+    width: auto !important;
+    max-width: none !important;
+    margin-left: 0px !important;
+    padding-left: 0px !important;
+    justify-content: flex-start !important;
+}
+
+.spartathlon-map-frame img {
+    display: block !important;
+    max-width: 140px !important;
+    filter: sepia(100%) hue-rotate(190deg) saturate(200%) drop-shadow(0 0 6px rgba(95, 165, 255, 0.3)) !important;
+}
+
+/* ============================================================================
+ * 3. BOTTOM LEFT: VISITED COUNTRIES FLAG GRID
+ * ============================================================================ */
+.region.bottom.left {
+    bottom: 45px !important;
+    margin-bottom: 0px !important;
+    padding-bottom: 0px !important;
+}
+
+.region.bottom.left .custom-country-grid {
+    position: relative !important;
+    top: 0px !important;
+    margin: 0px !important;
+    padding: 4px 8px !important;
+    width: auto !important;
+    max-width: 260px !important;
+    background: linear-gradient(135deg, rgba(20, 20, 20, 0.85) 0%, rgba(10, 10, 10, 0.95) 100%) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.4) !important;
+}
+
+.region.bottom.left .custom-country-grid .country-table {
+    border-collapse: separate !important;
+    border-spacing: 6px 2px !important;
+    margin: 0 !important;
+    width: auto !important;
+}
+
+.region.bottom.left .custom-country-grid td {
+    width: 50% !important;
+    text-align: left !important;
+    font-family: "Roboto Condensed", "Helvetica Neue", Arial, sans-serif;
+    font-size: 9px !important;
+    font-weight: 500 !important;
+    line-height: 12px !important;
+    letter-spacing: 0.3px;
+    text-transform: uppercase !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+    white-space: nowrap !important;
+    padding: 1px 4px !important;
+}
+
+.region.bottom.left .custom-country-grid td img {
+    display: inline-block !important;
+    width: 13px !important;
+    height: 9px !important;
+    vertical-align: middle !important;
+    margin-right: 4px !important;
+    border-radius: 1px !important;
+}
+
+/* ============================================================================
+ * 4. CENTER: WORLD TRAVEL MAP (MMM-iHaveBeenThere)
+ * ============================================================================ */
+.region.middle.center {
+    z-index: 50 !important;
+}
+
+.MMM-iHaveBeenThere {
+    width: 1020px !important;
+    max-width: 1020px !important;
+    height: 580px !important;
+    overflow: visible !important;
+    transform: translate(-20px, -85px) !important;
+    margin: 0 auto !important;
+    position: relative !important;
+    z-index: 50 !important;
+}
+
+.MMM-iHaveBeenThere #MapDiv {
+    width: 1020px !important;
+    max-width: 1020px !important;
+    height: 580px !important;
+    overflow: visible !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+}
+
+.MMM-iHaveBeenThere g[role="menuitem"] path,
+.MMM-iHaveBeenThere .amcharts-map-area-selected {
+    fill: white !important;
+}
+
+.MMM-iHaveBeenThere svg path[d^="m2,106h28l24"] {
+    fill: #FFB300 !important;
+    stroke: #FFB300 !important;
+}
+
+.MMM-iHaveBeenThere text[font-size="30"],
+.MMM-iHaveBeenThere .amcharts-label {
+    display: none !important;
+}
+
+/* ============================================================================
+ * 5. TOP RIGHT: SPARTA CLOCK & WEATHER
+ * ============================================================================ */
+.athens-clock {
+    margin-bottom: 5px !important;
+}
+
+.athens-clock .module-header {
+    display: block !important;
+    visibility: visible !important;
+    font-size: 22px !important;
+    font-weight: bold !important;
+    color: #5fa5ff !important;
+    text-align: right !important;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid rgba(95, 165, 255, 0.25) !important;
+    padding-bottom: 4px !important;
+    margin-bottom: 2px !important;
+}
+
+.athens-clock .time {
+    font-size: 45px !important;
+}
+
+.athens-clock .date {
+    font-size: 14px !important;
+}
+
+.region.top.right .module.weather {
+    margin-top: 20px !important;
+    margin-bottom: 2px !important;
+    margin-left: auto !important;
+    margin-right: 0px !important;
+    padding-bottom: 0px !important;
+    text-align: right !important;
+    min-width: 0 !important;
+    width: auto !important;
+}
+
+.region.top.right .module.weather table {
+    margin-left: auto !important;
+    margin-right: 0px !important;
+    width: auto !important;
+}
+
+.weather .header,
+.weather header {
+    border-bottom: none !important;
+    padding-bottom: 0px !important;
+    margin-bottom: 4px !important;
+    text-shadow: none !important;
+}
+
+.weather .temp,
+.weather .temp .bright {
+    font-size: 36px !important;
+}
+
+.weather table,
+.weather td,
+.weather span,
+.weather .wind,
+.weather .humidity {
+    font-size: 13px !important;
+    line-height: 16px !important;
+}
+
+.weather .weather-icon {
+    transform: scale(0.85) !important;
+}
+
+/* Compact 12-Day Forecast */
+.region.top.right .sparta-forecast {
+    min-width: 0 !important;
+    width: auto !important;
+    margin-left: auto !important;
+    margin-right: 0px !important;
+    text-align: right !important;
+}
+
+.sparta-forecast table,
+.sparta-forecast tr,
+.sparta-forecast td,
+.sparta-forecast span,
+.sparta-forecast .day,
+.sparta-forecast .max-temp,
+.sparta-forecast .min-temp {
+    font-size: 10px !important;
+    line-height: 12px !important;
+    padding-top: 1px !important;
+    padding-bottom: 1px !important;
+}
+
+.sparta-forecast .weather-icon,
+.sparta-forecast i {
+    font-size: 11px !important;
+    transform: scale(0.75) !important;
+}
+
+/* ============================================================================
+ * 6. BOTTOM RIGHT: MARKET INDEX HUD (MMM-MktIndex)
+ * ============================================================================ */
+.region.top.right .module.MMM-MktIndex {
+    position: relative !important;
+    max-width: 420px !important;
+    margin-top: 20px !important;
+    margin-bottom: 0px !important;
+    margin-left: auto !important;
+    margin-right: 0px !important;
+    padding: 8px 8px 2px 8px !important;
+    background: linear-gradient(135deg, rgba(10, 15, 25, 0.6) 0%, rgba(0, 0, 0, 0.8) 100%) !important;
+    border: 1px solid rgba(0, 163, 224, 0.25) !important;
+    border-radius: 6px !important;
+    box-shadow: 0 0 15px rgba(0, 163, 224, 0.1);
+    transform: scale(0.65) !important;
+    transform-origin: top right !important;
+}
+
+.MMM-MktIndex .module-header,
+.MMM-MktIndex header {
+    color: #5fa5ff !important;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(95, 165, 255, 0.25) !important;
+    padding-bottom: 4px !important;
+    margin-bottom: 8px !important;
+    text-shadow: none !important;
+}
+
+.MMM-MktIndex .module-content {
+    visibility: hidden !important;
+}
+
+.MMM-MktIndex table,
+.MMM-MktIndex table * {
+    visibility: visible !important;
+}
+
+.MMM-MktIndex table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    background: transparent !important;
+    margin-bottom: -15px !important;
+}
+
+.MMM-MktIndex th {
+    background-color: rgba(45, 50, 60, 0.8) !important;
+    color: #5fa5ff !important;
+    font-weight: bold !important;
+    font-size: 11px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    padding: 4px 6px !important;
+    border: 1px solid #111111 !important;
+    text-align: right !important;
+}
+
+.MMM-MktIndex th:first-child {
+    text-align: left !important;
+}
+
+.MMM-MktIndex td {
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 13px !important;
+    padding: 4px 6px !important;
+    vertical-align: middle !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.MMM-MktIndex tr:last-child td {
+    border-bottom: none !important;
+}
+
+.MMM-MktIndex td.stock-name {
+    color: #FFFFFF !important;
+    font-weight: bold !important;
+    text-align: left !important;
+}
+
+.MMM-MktIndex td.stock-price {
+    color: rgba(255, 224, 102, 0.85) !important;
+    text-shadow: 0 0 4px rgba(255, 224, 102, 0.15);
+    font-weight: 500 !important;
+    text-align: right !important;
+}
+
+.MMM-MktIndex td.stock-prev {
+    color: #778090 !important;
+    text-align: right !important;
+    font-size: 12px !important;
+}
+
+.MMM-MktIndex .up,
+.MMM-MktIndex .stock-change.up,
+.MMM-MktIndex .stock-change-pct.up {
+    color: #00FF66 !important;
+    font-weight: bold !important;
+    text-align: right !important;
+}
+
+.MMM-MktIndex td.stock-change.up::before {
+    content: "▲ " !important;
+    font-size: 10px !important;
+    vertical-align: middle !important;
+    margin-right: 2px !important;
+}
+
+.MMM-MktIndex .down,
+.MMM-MktIndex .stock-change.down,
+.MMM-MktIndex .stock-change-pct.down {
+    color: #FF3344 !important;
+    font-weight: bold !important;
+    text-align: right !important;
+}
+
+.MMM-MktIndex td.stock-change.down::before {
+    content: "▼ " !important;
+    font-size: 10px !important;
+    vertical-align: middle !important;
+    margin-right: 2px !important;
+}
+
+/* Crisp Greek flag icon in the top-right Sparta clock header */
+.athens-clock .module-header img.clock-flag {
+    display: inline-block !important;
+    width: 24px !important;
+    height: 16px !important;
+    vertical-align: middle !important;
+    margin-right: 8px !important;
+    margin-bottom: 3px !important;
+    border-radius: 2px !important;
+}
+
+/* Bring BBC World News ticker on top of the countries table with a clean black backdrop */
+.region.bottom.bar,
+.module.newsfeed {
+    z-index: 100 !important;
+    background-color: #000000 !important;
+    padding-top: 6px !important;
+    padding-bottom: 4px !important;
+}
+
+/* Bring BBC World News ticker on top of the countries table with a clean black backdrop */
+.region.bottom.bar,
+.module.newsfeed {
+    z-index: 100 !important;
+    background-color: #000000 !important;
+    padding-top: 6px !important;
+    padding-bottom: 4px !important;
+}
+
+/* Layer world map (z-index: 50) above the bottom-left countries card (z-index: 1) */
+.region.bottom.left {
+    z-index: 1 !important;
+}
+.region.bottom.left .custom-country-grid {
+    background: rgba(15, 15, 15, 0.55) !important;
+}
+.region.middle.center {
+    position: relative !important;
+    z-index: 50 !important;
+    pointer-events: none !important;
+}
+
+/* 1. Countries card at the bottom-most layer (z-index: 1) & compact enough to show all 19 rows */
+.region.bottom.left {
+    bottom: 65px !important;
+    z-index: 1 !important;
+}
+.region.bottom.left .custom-country-grid {
+    background: transparent !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    box-shadow: none !important;
+    padding: 3px 6px !important;
+}
+.region.bottom.left .custom-country-grid td {
+    font-size: 8.5px !important;
+    line-height: 10.5px !important;
+    padding: 0.5px 4px !important;
+}
+
+/* 2. World map sits on top of the countries (z-index: 50) */
+.region.middle.center,
+.MMM-iHaveBeenThere {
+    z-index: 50 !important;
+    pointer-events: none !important;
+}
+
+/* 3. BBC World News text sits on top of everything (z-index: 100) without filling the whole screen */
+.module.newsfeed {
+    position: relative !important;
+    z-index: 100 !important;
+    text-shadow: 0 0 6px #000000, 0 0 10px #000000 !important;
+}
+
+/* Shrink BBC World News ticker source label and headline text */
+.module.newsfeed .newsfeed-source {
+    font-size: 11px !important;
+    line-height: 14px !important;
+}
+.module.newsfeed .newsfeed-title {
+    font-size: 15px !important;
+    line-height: 19px !important;
+}
