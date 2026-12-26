@@ -53,3 +53,6 @@ A tailored MagicMirror² dashboard for Raspberry Pi, crafted with a sharp **blue
 * **MagicMirror² Platform:** Created by [Michael Teeuw](https://magicmirror.builders).
 * **Custom Layout, Theme & Modules:** Implemented by **Christina Austin**.
 * **Country Flag Icons:** Provided by [Flagpedia.net](https://flagpedia.net).
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
