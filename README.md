@@ -2,7 +2,7 @@
 
 ![MagicMirror Dashboard Preview](preview.png)
 
-A personalized Raspberry Pi smart mirror dashboard designed with a high-contrast **Greek Blue (`#5fa5ff` / `#00A3E0`)** and pure **OLED Black (`#000000`)** theme.
+A tailored MagicMirror² dashboard for Raspberry Pi, crafted with a sharp **blue (`#5fa5ff` / `#00A3E0`)** on pure **OLED black (`#000000`)** visual theme.
 
 ## Screen Layout & Features
 
