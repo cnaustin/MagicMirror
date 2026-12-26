@@ -162,7 +162,7 @@ header {
     max-width: 1020px !important;
     height: 580px !important;
     overflow: visible !important;
-    transform: translate(-20px, -85px) !important;
+    transform: translate(-20px, -35px) !important;
     margin: 0 auto !important;
     position: relative !important;
     z-index: 50 !important;
@@ -498,3 +498,13 @@ header {
     font-size: 15px !important;
     line-height: 19px !important;
 }
+
+.MMM-iHaveBeenThere {
+  margin-top: 150px;
+}
+
+/* Hide duplicate SVG map title inside MMM-iHaveBeenThere */
+.MMM-iHaveBeenThere #MapDiv svg text { display: none !important; }
+
+/* Hide duplicate SVG map title inside MMM-iHaveBeenThere */
+.MMM-iHaveBeenThere #MapDiv svg text { display: none !important; }

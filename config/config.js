@@ -117,7 +117,7 @@ let config = {
       position: "middle_center",
       header: "",
       config: {
-         title: "",  //"PERENNIAL ODYSSEY",
+         title: "PERENNIAL ODYSSEY",
          home_desc: "Phoenix",
          AnimationEnabled: true,
          pauseDuration: 2.0,
