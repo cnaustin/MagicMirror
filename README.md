@@ -42,14 +42,11 @@ A tailored MagicMirror² dashboard for Raspberry Pi, crafted with a sharp **blue
    ```bash
    cd ~/MagicMirror/modules/MMM-iHaveBeenThere && npm install
    cd ~/MagicMirror/modules/MMM-MktIndex && npm install
-
-cd ~/Desktop/my-magicmirror-github && \
-python3 -c '
-p = "README.md"
-txt = open(p).read()
-old = "4. Validate your configuration and restart MagicMirror:
-
-        cd ~/MagicMirror && node --run config:check && pm2 restart MagicMirror
+   ```
+4. Validate your configuration and restart MagicMirror²:
+   ```bash
+   cd ~/MagicMirror && npm run config:check && pm2 restart MagicMirror
+   ```
 
 ## Credits & Attribution
 
