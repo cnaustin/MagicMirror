@@ -1,13 +1,13 @@
 /* ============================================================================
- * MagicMirror² Configuration & Custom Implementation
+ * MagicMirrorÂ² Configuration & Custom Implementation
  *
- * MagicMirror² Founder & Creator: Michael Teeuw (https://magicmirror.builders)
+ * MagicMirrorÂ² Founder & Creator: Michael Teeuw (https://magicmirror.builders)
  * Custom Implementation, Layout & Modules: Christina Austin
  * Last Updated: 2026-12-26
  * ============================================================================ */
 
 /*
- * MagicMirror²
+ * MagicMirrorÂ²
  * Module: MMM-iHaveBeenThere
  *
  * By Sebastian Merkel
@@ -27,7 +27,7 @@ Module.register("MMM-iHaveBeenThere", {
 
     home_lat: 48.1548256,
     home_lon: 11.4017537,
-    home_desc: "München",
+    home_desc: "MÃ¼nchen",
 
     away_lat: [
       48.8588377,
@@ -79,17 +79,17 @@ Module.register("MMM-iHaveBeenThere", {
     wrapper.style.width = "100%";
     wrapper.style.position = "relative";
 
-    // 💡 CREATE A CENTERED HTML TITLE ELEMENT
+    // ðŸ’¡ CREATE A CENTERED HTML TITLE ELEMENT
     const titleElement = document.createElement("div");
-    titleElement.innerHTML = "PERENNIAL ODYSSEY";
+    titleElement.innerHTML = this.config.title; if (!this.config.title) titleElement.style.display = "none";
     titleElement.style.textAlign = "center";
     titleElement.style.width = "100%";
     titleElement.style.fontSize = "42px";
     titleElement.style.fontWeight = "800";
     titleElement.style.color = "#FFFFFF";
-    titleElement.style.letterSpacing = "4px";       // 👈 Clean, modern tracking (spaced letters)
+    titleElement.style.letterSpacing = "4px";       // ðŸ‘ˆ Clean, modern tracking (spaced letters)
     titleElement.style.marginBottom = "10px"; // Space between title and map
-    // 💡 THE GRADIENT ENGINE (Creates a flawless text color transition)
+    // ðŸ’¡ THE GRADIENT ENGINE (Creates a flawless text color transition)
     titleElement.style.background = "linear-gradient(90deg, #ffffff 0%, #70a1ff 50%, #1e90ff 100%)";
     titleElement.style.webkitBackgroundClip = "text";
     titleElement.style.webkitTextFillColor = "transparent";
@@ -97,7 +97,7 @@ Module.register("MMM-iHaveBeenThere", {
     // Adds a soft back-glow behind the transparent gradient text
     titleElement.style.filter = "drop-shadow(0px 2px 8px rgba(255, 255, 255, 0.15))";
   
-    // 👇 ADD THIS LINE TO NUDGE IT RIGHT
+    // ðŸ‘‡ ADD THIS LINE TO NUDGE IT RIGHT
     titleElement.style.paddingLeft = "100px";   // Increase this number to push it further
     wrapper.appendChild(titleElement);
 
@@ -128,43 +128,43 @@ Module.register("MMM-iHaveBeenThere", {
       data: []
     };
 
-    // 💡 Automated Helper to generate a flag emoji for ANY country or city text string
+    // ðŸ’¡ Automated Helper to generate a flag emoji for ANY country or city text string
     function getFlagEmoji(text) {
       if (!text) return "";
       var clean = text.toLowerCase();
 
       // 1. DIRECT HARDCODED DICTIONARY (Best for custom titles, phrases, and specific cities)
-      if (clean.includes("paris") || clean.includes("france")) return " 🇫🇷";
-      if (clean.includes("london") || clean.includes("uk") || clean.includes("united kingdom") || clean.includes("england")) return " 🇬🇧";
-      if (clean.includes("bukarest") || clean.includes("romania")) return " 🇷🇴";
-      if (clean.includes("istanbul") || clean.includes("turkey")) return " 🇹🇷";
-      if (clean.includes("perth") || clean.includes("australia")) return " 🇦🇺";
-      if (clean.includes("sparta") || clean.includes("sparti") || clean.includes("σπαρτη") || clean.includes("greece")) return " 🇬🇷";
-      if (clean.includes("united states") || clean.includes("us") || clean.includes("usa") || clean.includes("new york")) return " 🇺🇸";
-      if (clean.includes("iceland")) return " 🇮🇸";
-      if (clean.includes("seoul") || clean.includes("korea")) return " 🇰🇷";
-      if (clean.includes("münchen") || clean.includes("germany") || clean.includes("munich")) return " 🇩🇪";
+      if (clean.includes("paris") || clean.includes("france")) return " ðŸ‡«ðŸ‡·";
+      if (clean.includes("london") || clean.includes("uk") || clean.includes("united kingdom") || clean.includes("england")) return " ðŸ‡¬ðŸ‡§";
+      if (clean.includes("bukarest") || clean.includes("romania")) return " ðŸ‡·ðŸ‡´";
+      if (clean.includes("istanbul") || clean.includes("turkey")) return " ðŸ‡¹ðŸ‡·";
+      if (clean.includes("perth") || clean.includes("australia")) return " ðŸ‡¦ðŸ‡º";
+      if (clean.includes("sparta") || clean.includes("sparti") || clean.includes("ÏƒÏ€Î±ÏÏ„Î·") || clean.includes("greece")) return " ðŸ‡¬ðŸ‡·";
+      if (clean.includes("united states") || clean.includes("us") || clean.includes("usa") || clean.includes("new york")) return " ðŸ‡ºðŸ‡¸";
+      if (clean.includes("iceland")) return " ðŸ‡®ðŸ‡¸";
+      if (clean.includes("seoul") || clean.includes("korea")) return " ðŸ‡°ðŸ‡·";
+      if (clean.includes("mÃ¼nchen") || clean.includes("germany") || clean.includes("munich")) return " ðŸ‡©ðŸ‡ª";
       
-      // 💡 ADD ANY MISSING CITIES OR PHRASES RIGHT HERE:
-      if (clean.includes("tokyo") || clean.includes("japan")) return " 🇯🇵";
-      if (clean.includes("rome") || clean.includes("italy")) return " 🇮🇹";
-      if (clean.includes("barcelona") || clean.includes("madrid") || clean.includes("spain")) return " 🇪🇸";
+      // ðŸ’¡ ADD ANY MISSING CITIES OR PHRASES RIGHT HERE:
+      if (clean.includes("tokyo") || clean.includes("japan")) return " ðŸ‡¯ðŸ‡µ";
+      if (clean.includes("rome") || clean.includes("italy")) return " ðŸ‡®ðŸ‡¹";
+      if (clean.includes("barcelona") || clean.includes("madrid") || clean.includes("spain")) return " ðŸ‡ªðŸ‡¸";
       
-      // 💡 ADDED MISSING COUNTRIES & REGIONS RIGHT HERE:
-      if (clean.includes("wales")) return " 🏴󠁧󠁢󠁷󠁬󠁳󠁿";
-      if (clean.includes("northern ireland")) return " 🇬🇧"; // Fallback to UK flag for cross-platform system font compatibility
-      if (clean.includes("bahamas")) return " 🇧🇸";
-      if (clean.includes("jordan")) return " 🇯🇴";
-      if (clean.includes("equador") || clean.includes("ecuador") || clean.includes("galapagos")) return " 🇪🇨";
-      if (clean.includes("chile")) return " 🇨🇱";
-      if (clean.includes("china")) return " 🇨🇳"; 
-      if (clean.includes("india")) return " 🇮🇳";
-      if (clean.includes("peru")) return " 🇵🇪";
-      if (clean.includes("new zealand")) return " 🇳🇿";
-      if (clean.includes("colombia")) return " 🇨🇴";
-      if (clean.includes("israel")) return " 🇮🇱";
-      if (clean.includes("virgin islands")) return " 🇻🇬"; // Standard British Virgin Islands flag mapping
-      if (clean.includes("puerto rico")) return " 🇵🇷";
+      // ðŸ’¡ ADDED MISSING COUNTRIES & REGIONS RIGHT HERE:
+      if (clean.includes("wales")) return " ðŸ´ó §ó ¢ó ·ó ¬ó ³ó ¿";
+      if (clean.includes("northern ireland")) return " ðŸ‡¬ðŸ‡§"; // Fallback to UK flag for cross-platform system font compatibility
+      if (clean.includes("bahamas")) return " ðŸ‡§ðŸ‡¸";
+      if (clean.includes("jordan")) return " ðŸ‡¯ðŸ‡´";
+      if (clean.includes("equador") || clean.includes("ecuador") || clean.includes("galapagos")) return " ðŸ‡ªðŸ‡¨";
+      if (clean.includes("chile")) return " ðŸ‡¨ðŸ‡±";
+      if (clean.includes("china")) return " ðŸ‡¨ðŸ‡³"; 
+      if (clean.includes("india")) return " ðŸ‡®ðŸ‡³";
+      if (clean.includes("peru")) return " ðŸ‡µðŸ‡ª";
+      if (clean.includes("new zealand")) return " ðŸ‡³ðŸ‡¿";
+      if (clean.includes("colombia")) return " ðŸ‡¨ðŸ‡´";
+      if (clean.includes("israel")) return " ðŸ‡®ðŸ‡±";
+      if (clean.includes("virgin islands")) return " ðŸ‡»ðŸ‡¬"; // Standard British Virgin Islands flag mapping
+      if (clean.includes("puerto rico")) return " ðŸ‡µðŸ‡·";
 
       // 2. FALLBACK DICTIONARY (Extracts plain names like "Greece 2024" -> "Greece")
       var countryOnly = text.replace(/[0-9]/g, '').trim().toLowerCase();
@@ -214,7 +214,7 @@ Module.register("MMM-iHaveBeenThere", {
         lat.push(this.config.home_lat);
       }
       
-      // ✈️ If visiting the United States, inject flight legs to Barrow, Hyder, AND Kona
+      // âœˆï¸ If visiting the United States, inject flight legs to Barrow, Hyder, AND Kona
       if (this.config.away_desc[i] === "United States") {
         lat.push(71.2906);  // Barrow Lat
         lat.push(55.9161);  // Hyder Lat
@@ -235,7 +235,7 @@ Module.register("MMM-iHaveBeenThere", {
         lon.push(this.config.home_lon);
       }
 
-      // ✈️ If visiting the United States, inject flight legs to Barrow, Hyder, AND Kona
+      // âœˆï¸ If visiting the United States, inject flight legs to Barrow, Hyder, AND Kona
       if (this.config.away_desc[i] === "United States") {
         lon.push(-156.7886); // Barrow Lon
         lon.push(-130.0247); // Hyder Lon
@@ -300,10 +300,10 @@ Module.register("MMM-iHaveBeenThere", {
       images.push(dest);
     }
     
-    // 💡 INJECT BARROW Target Circle HERE (Plots on map without adding to text list)
+    // ðŸ’¡ INJECT BARROW Target Circle HERE (Plots on map without adding to text list)
     const barrowCircle = {
       svgPath: this.targetSVG,
-      title: "Barrow AK 🇺🇸",
+      title: "Barrow AK ðŸ‡ºðŸ‡¸",
       color: this.config.colorTargetPoints,
       labelColor: this.config.colorTargetPoints,
       latitude: 71.2906,
@@ -312,10 +312,10 @@ Module.register("MMM-iHaveBeenThere", {
     };
     images.push(barrowCircle);
     
-    // 💡 INJECT HYDER Target Circle HERE (Plots on map without adding to text list)
+    // ðŸ’¡ INJECT HYDER Target Circle HERE (Plots on map without adding to text list)
     const hyderCircle = {
       svgPath: this.targetSVG,
-      title: "Hyder AK 🇺🇸",
+      title: "Hyder AK ðŸ‡ºðŸ‡¸",
       color: this.config.colorTargetPoints,
       labelColor: this.config.colorTargetPoints,
       latitude: 55.9161,
@@ -324,10 +324,10 @@ Module.register("MMM-iHaveBeenThere", {
     };
     images.push(hyderCircle);
     
-    // 💡 INJECT KONA Target Circle HERE (Plots on map without adding to text list)
+    // ðŸ’¡ INJECT KONA Target Circle HERE (Plots on map without adding to text list)
     const konaCircle = {
       svgPath: this.targetSVG,
-      title: "Kona HI 🇺🇸",
+      title: "Kona HI ðŸ‡ºðŸ‡¸",
       color: this.config.colorTargetPoints,
       labelColor: this.config.colorTargetPoints,
       latitude: 19.6396,
@@ -486,7 +486,7 @@ Module.register("MMM-iHaveBeenThere", {
 
         imagesSettings: {
           // color of the points on the map
-          color: this.config.colorTargetPionts,
+          color: this.config.colorTargetPoints,
           selectedColor: "#585869",
           pauseDuration: this.config.pauseDuration,
           animationDuration: this.config.animationDuration,
