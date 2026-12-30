@@ -11,8 +11,8 @@ A tailored MagicMirror² dashboard for Raspberry Pi.
 * Displays the Spartathlon course silhouette map on the left alongside a live `Days / Hours / Minutes / Seconds` countdown badge on the right.
 
 ### Bottom Left — Visited Countries Flag Grid (`helloworld`)
-* Compact 2-column table displaying **37 visited countries and territories** with crisp PNG flag icons served via [Flagpedia.net](https://flagpedia.net) (`flagcdn.com`).
-* Positioned cleanly beneath the world map layer and above the bottom news ticker.
+* Compact 2-column table displaying **37 visited countries and territories** with PNG flag icons served via [Flagpedia.net](https://flagpedia.net) (`flagcdn.com`).
+* Positioned  beneath the world map layer and above the bottom news ticker.
 
 ### Center — Interactive Travel & Flight Map (`MMM-iHaveBeenThere`)
 * Highlights all **37 visited destinations** in pale blue with animated flight arcs originating from **Phoenix, AZ** (including legs to Barrow, Hyder, and Kona).
@@ -21,7 +21,7 @@ A tailored MagicMirror² dashboard for Raspberry Pi.
 ### Top Right — Sparta Clock, 12-Day Weather & Market Index
 * **Sparta Local Clock (`clock`):** Live 24-hour time and date for `Europe/Athens` (`Σπαρτη`) with a Greek flag header icon.
 * **Sparta Weather & 12-Day Forecast (`weather`):** Current conditions and an extended 12-day Open-Meteo forecast for Sparta, Greece (`37.0745, 22.4303`).
-* **Financial Market HUD (`MMM-MktIndex`):** Compact market table tracking **DOW 30, Nasdaq, S&P 500, 10yr Bond, Crude Oil, and EUR/USD** with color-coded directional indicators.
+* **Financial Market HUD (`MMM-MktIndex`):** Compact market table tracking **DOW 30, Nasdaq, S&P 500, 10yr Bond, Crude Oil, and EUR/USD** with color-coded directional indicators. This needs some TLC.
 
 ### Bottom Bar — World News Ticker (`newsfeed`)
 * Rotating headlines from **BBC World News** styled in compact typography along the bottom edge.
