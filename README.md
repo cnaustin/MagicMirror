@@ -2,7 +2,7 @@
 
 ![MagicMirror Dashboard Preview](preview.png)
 
-A tailored MagicMirror² dashboard for Raspberry Pi, crafted with a sharp **blue (`#5fa5ff` / `#00A3E0`)** on pure **OLED black (`#000000`)** visual theme.
+A tailored MagicMirror² dashboard for Raspberry Pi.
 
 ## Screen Layout & Features
 
