@@ -7,7 +7,7 @@ A tailored MagicMirror² dashboard for Raspberry Pi.
 ## Screen Layout & Features
 
 ### Top Left — Spartathlon 2027 Race Countdown (`MMM-Sparta`)
-* Custom module built specifically for the **246 km Athens-to-Sparta** ultramarathon (`2027-09-25T07:00:00`).
+* Custom module built specifically for the **246 km / 153 mile Athens-to-Sparta** ultramarathon (`2027-09-25T07:00:00`).
 * Displays the Spartathlon course silhouette map on the left alongside a live `Days / Hours / Minutes / Seconds` countdown badge on the right.
 
 ### Bottom Left — Visited Countries Flag Grid (`helloworld`)
